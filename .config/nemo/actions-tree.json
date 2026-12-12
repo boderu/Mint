@@ -314,6 +314,13 @@
           "accelerator": null
         },
         {
+          "uuid": "fetch-10-youtube-videos.nemo_action",
+          "type": "action",
+          "user-label": null,
+          "user-icon": null,
+          "accelerator": null
+        },
+        {
           "uuid": "fetch-25-youtube-videos.nemo_action",
           "type": "action",
           "user-label": null,
@@ -436,6 +443,20 @@
     },
     {
       "uuid": "clone-git-repo@anaximeno.nemo_action",
+      "type": "action",
+      "user-label": null,
+      "user-icon": null,
+      "accelerator": null
+    },
+    {
+      "uuid": "gpsbabel-convert.nemo_action",
+      "type": "action",
+      "user-label": null,
+      "user-icon": null,
+      "accelerator": null
+    },
+    {
+      "uuid": "typst-compile2pdf.nemo_action",
       "type": "action",
       "user-label": null,
       "user-icon": null,
